@@ -23,18 +23,6 @@
 
     <div class="container my-4">
         <h2 style="border-bottom: 2px solid #ccc;">High-Level Requirements</h2>
-        <h4>Unified App Shell</h4>
-        <ul>
-            <li>Designing a seamless experience that allows users to navigate between the main app and various 
-                sub-games with ease. This shell will be based on the PHT Lab’s other application, NetGauge, to 
-                ensure a consistent visual style between projects. We will be creating 3-5 specialized Twine 
-                games inspired by workshops conducted within the community, each focused on collecting a specific 
-                hypertension metric (such as dietary logs or blood pressure). These games will serve as examples, 
-                providing a blueprint for how future community-generated content can utilize storytelling as a 
-                form of medical data collection. This also includes extensive documentation and organization 
-                within our games to ensure non-technical users are able to produce their own Twine narratives.
-            </li>
-        </ul>
         <h4>Flutter Platform Accommodation</h4>
         <ul>
             <li>To support platform integration, Flutter serves as the central application layer that connects 
@@ -45,19 +33,6 @@
                 health data collection, enabling real-time processing, storage, and feedback within the app. 
                 By using Flutter as this unifying layer, we maintain consistency across platforms while ensuring 
                 that culturally grounded gameplay remains tightly coupled with meaningful health tracking.
-            </li>
-        </ul>
-        <h4>Firebase Storage</h4>
-        <ul>
-            <li>CardioCare Quest requires a reliable and scalable system for storing health-related data generated 
-                through gameplay. User interactions within Twine modules—such as dietary inputs or blood pressure 
-                logs—must be captured, structured, and transmitted through the Flutter application to Firebase for 
-                secure storage. This system ensures that data is consistently synchronized across sessions and 
-                devices while remaining organized for efficient retrieval and future analysis. By leveraging 
-                Firebase’s real-time capabilities and its integration with Flutter via FlutterFire, the platform 
-                maintains a streamlined backend pipeline that supports accurate data collection without adding 
-                unnecessary development complexity.
-
             </li>
         </ul>
         <h4>High-Fidelity Game Design</h4>
@@ -72,11 +47,29 @@
                 that feels both polished and immersive while supporting the app’s health tracking objectives. 
             </li>
         </ul>
+        <h4>Blood Pressure Measurements</h4>
+         <ul>
+            <li>Creating a relaxing fidget game for taking measurements.</li>
+        </ul>
+        <h4>Education</h4>
+        <ul>
+            <li>Story-based focused game focused on education of factors throughout the body.</li>
+        </ul>
+        <h4>General Hypertension</h4>
+        <ul>
+            <li>Bingo board filled by completing tasks & answering trivia questions.</li>
+        </ul>
+        <h4>Exercise</h4>
+        <ul>
+            <li>A live human and zombie chase, tracking steps in real life in order to run away from the horde.</li>
+        </ul>
+        <h4>Dieting</h4>
+        <ul>
+            <li>Food truck game focused on taking orders and learning healthy food preparation options to maximize healthiness and satisfaction scores.</li>
+        </ul>
+        
  
         <h2 style="border-bottom: 2px solid #ccc;">Technologies</h2>
-        <h4>Figma</h4>
-        <p>This will be used as our primary UI/UX design tool. It will allow us to create high-fidelity
-            interactive prototypes and designs for our app shell and Twine games we develop.</p>
         <h4>Flutter</h4>
         <p>This will be the tool used to design the surrounding app shell of CardioCare Quest. The
             platform for telemetry collection will be implemented within the Flutter shell and will be the
@@ -87,16 +80,9 @@
         <h4>JavaScript</h4>
         <p>This language will be used for the process of data collection, building out hooks within the
             game, and to support the architecture for the Twine to Flutter integration bridge.</p>
-            <h4>Firebase</h4>
-        <p>Firebase serves as the backend infrastructure for CardioCare Quest, handling the storage and synchronization 
-            of user-generated health data. It enables real-time data updates and integrates seamlessly with Flutter 
-            through FlutterFire, ensuring reliable and scalable data management across the application.</p>
         <h4>GitHub</h4>
         <p>Our version control system. This ensures that our codebase is properly stored and
             accommodates all aspects of collaborative development throughout the project lifecycle.</p>
- 
-        <h2 style="border-bottom: 2px solid #ccc;">Current Tech Demo</h2>
-        <a href="https://github.com/jvc68/CardioCareQuestDemo">CardioCareQuestDemo Repository</a>
     </div>
     
     <div class="container">
